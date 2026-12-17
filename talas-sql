@@ -1,0 +1,5 @@
+CREATE TABLE factura (
+  id SERIAL PRIMARY KEY,
+  cliente TEXT NOT NULL,
+  monto NUMERIC(10,2) NOT NULL
+);
